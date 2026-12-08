@@ -50,7 +50,7 @@ h3 { font-size: clamp(24px, 2.6vw, 32px); letter-spacing: -0.02em; line-height: 
 /* Kopfzeile */
 .kopf { background: var(--hell-flieder); position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(37,50,56,0.08); }
 .kopf .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 76px; }
-.kopf .logo img { height: 38px; width: auto; }
+.kopf .logo img { height: 52px; width: auto; }
 .kopf nav { display: flex; gap: 28px; align-items: center; }
 .kopf nav a { color: var(--anthrazit); text-decoration: none; font-weight: 700; font-size: 16px; }
 .kopf nav a:hover { color: var(--petrol); }
@@ -115,7 +115,7 @@ section { padding: clamp(72px, 9vw, 128px) 0; }
 /* Fußzeile */
 .fuss { background: var(--anthrazit); color: var(--hell-flieder); padding: 56px 0 40px; }
 .fuss .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; align-items: flex-end; }
-.fuss img { height: 40px; width: auto; }
+.fuss img { height: 52px; width: auto; }
 .fuss nav { display: flex; gap: 24px; flex-wrap: wrap; }
 .fuss a { color: var(--hell-flieder); }
 .fuss a:hover { color: var(--gelb); }
